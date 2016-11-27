@@ -1,0 +1,3 @@
+For web3
+run geth
+> geth --testnet --fast --rpc --rpccorsdomain "*" --rpcapi "web3,eth,personal" --rpcaddr "0.0.0.0"
